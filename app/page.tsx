@@ -61,7 +61,7 @@ export default function SiftDeleteLanding() {
           <div className="flex items-center gap-2">
             <span className="text-2xl">🧹</span>
             <span className="text-xl font-bold tracking-tight text-white">
-              Sift Delete
+              Siftstrym Delete
             </span>
           </div>
           <div className="flex items-center gap-3 sm:gap-4">
@@ -154,7 +154,6 @@ export default function SiftDeleteLanding() {
         {/* --- Product Showcase (GIF) --- */}
         <div className="w-full max-w-4xl pt-16 mx-auto sm:pt-20">
           <div className="relative w-full overflow-hidden border border-gray-700 rounded-2xl bg-gray-800 shadow-2xl aspect-video flex items-center justify-center group">
-            
             {/* Fallback Placeholder (Shows safely behind the image or while loading gracefully) */}
             <div className="absolute flex flex-col items-center gap-3 text-gray-500 z-0 px-4">
               <span className="text-4xl sm:text-5xl text-gray-600 mb-2">
@@ -171,11 +170,11 @@ export default function SiftDeleteLanding() {
             {/* Showcase Image */}
             <img
               src="/demo/showcase.gif"
-              alt="Sift Delete Interactive Showcase"
+              alt="Siftstrym Delete Interactive Showcase"
               className="absolute inset-0 w-full h-full object-cover transition-opacity duration-500 pointer-events-none group-hover:opacity-100 opacity-90 z-10 bg-gray-900/50"
               onError={(e) => {
                 // UI Fix: Automatically hides the broken image icon if the user hasn't uploaded their GIF yet!
-                e.currentTarget.style.display = 'none';
+                e.currentTarget.style.display = "none";
               }}
             />
 
@@ -194,7 +193,7 @@ export default function SiftDeleteLanding() {
             </h2>
             <p className="text-gray-400 max-w-2xl mx-auto">
               To avoid the tool spamming the server and risk getting you banned,
-              Sift Delete uses advanced logic to mimic human behavior.
+              Siftstrym Delete uses advanced logic to mimic human behavior.
             </p>
           </div>
 
@@ -253,7 +252,7 @@ export default function SiftDeleteLanding() {
                 State Persistence
               </h3>
               <p className="text-gray-400 text-sm">
-                Accidentally close the tab? Sift Delete securely caches
+                Accidentally close the tab? Siftstrym Delete securely caches
                 processed Tweet IDs locally, instantly skipping them on the next
                 run to save time.
               </p>
@@ -379,11 +378,11 @@ export default function SiftDeleteLanding() {
                 className="inline-flex items-center gap-2 px-6 py-3 bg-gray-800 border border-gray-700 rounded-xl text-white font-bold cursor-grab active:cursor-grabbing hover:bg-gray-700 transition-all shadow-sm"
               >
                 <GripVertical size={18} className="text-[#1D9BF0]" />
-                Sift Delete
+                Siftstrym Delete
               </a>
 
               <p className="text-sm text-gray-400 mt-4 font-medium">
-                ↑ Drag this button to your Bookmarks Bar
+                ↑ Drag this button to Bookmarks Bar
               </p>
             </div>
 
@@ -410,8 +409,9 @@ export default function SiftDeleteLanding() {
                 Project Lineage & Credits
               </h3>
               <p className="text-gray-400 leading-relaxed mb-4">
-                Sift Delete is an open-source, modernized fork built upon the
-                foundational logic conceived by the original developer of the{" "}
+                Siftstrym Delete is an open-source, modernized fork built upon
+                the foundational logic conceived by the original developer of
+                the{" "}
                 <a
                   href="https://x-cleanup-tool.pages.dev/en/"
                   target="_blank"
@@ -425,7 +425,7 @@ export default function SiftDeleteLanding() {
               <p className="text-gray-400 leading-relaxed mb-4">
                 While the original project successfully identified how to
                 intercept X.com's internal GraphQL API without requiring
-                third-party OAuth access, <strong>Sift Delete</strong>{" "}
+                third-party OAuth access, <strong>Siftstrym Delete</strong>{" "}
                 completely re-architects the execution layer. It introduced
                 Smart Rate Limit headers, exponential backoff, humanized timing
                 (jitter), state persistence, and a native React-inspired
@@ -438,7 +438,7 @@ export default function SiftDeleteLanding() {
                   belongs to the original developer.
                 </p>
                 <p className="text-gray-400 text-sm font-medium mb-4">
-                  Sift Delete is proudly licensed under the{" "}
+                  Siftstrym Delete is proudly licensed under the{" "}
                   <strong>MIT License</strong>.
                 </p>
                 <p className="text-gray-400 text-sm leading-relaxed mb-6">
@@ -477,7 +477,7 @@ export default function SiftDeleteLanding() {
           <span className="text-3xl mb-4 opacity-80 transition-all cursor-default flex items-center justify-center drop-shadow-sm">
             🧹
           </span>
-          <p className="text-white font-semibold mb-2">Sift Delete</p>
+          <p className="text-white font-semibold mb-2">Siftstrym Delete</p>
           <p className="text-gray-400 text-sm max-w-xl mb-6">
             An open-source tool for the community. Use responsibly. Automating
             actions via the web client violates X.com's Terms of Service. While

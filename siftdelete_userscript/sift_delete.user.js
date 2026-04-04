@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Sift Delete
+// @name         Siftstrym Delete
 // @namespace    http://tampermonkey.net/
 // @version      4.0
 // @description  Safely and efficiently bulk delete X.com posts and bookmarks with rate limit evasion and native UI.

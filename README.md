@@ -1,4 +1,4 @@
-# 🧹 Sift Delete
+# 🧹 Siftstrym Delete
 
 <!-- Shields.io Badges -->
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -10,7 +10,7 @@ A robust, modernized, and safe client-side script to bulk delete your posts (twe
 ## 📸 Interface Preview
 
 <!-- NOTE: Replace the string below with an actual image link showing your tool interface -->
-![Sift Delete UI Preview](placeholder-image-url.png)
+![Siftstrym Delete UI Preview](placeholder-image-url.png)
 
 ## 🚀 Features
 

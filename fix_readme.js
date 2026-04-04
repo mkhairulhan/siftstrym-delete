@@ -16,7 +16,7 @@ try {
     // Fix the markdown-destroyed hyperlink inside the javascript code
     jsCode = jsCode.replace(/\[https:\/\/x\.com\/i\/api\/graphql\/\]\(https:\/\/x\.com\/i\/api\/graphql\/\)/g, 'https://x.com/i/api/graphql/');
 
-    const newReadme = `# 🧹 Sift Delete
+    const newReadme = `# 🧹 Siftstrym Delete
 
 <!-- Shields.io Badges -->
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -28,7 +28,7 @@ A robust, modernized, and safe client-side script to bulk delete your posts (twe
 ## 📸 Interface Preview
 
 <!-- NOTE: Replace the string below with an actual image link showing your tool interface -->
-![Sift Delete UI Preview](placeholder-image-url.png)
+![Siftstrym Delete UI Preview](placeholder-image-url.png)
 
 ## 🚀 Features
 
